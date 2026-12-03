@@ -3,3 +3,31 @@
     padding: 0;
     margin: 0;
 }
+#cabeca {
+    display: flex;
+    padding: 10px;
+    width: 1200px;
+    height: 67px;
+    background-color: rgb(41, 118, 125);
+    margin: 0px 25px;
+}
+#navegacao {
+    display: flex;
+    gap: 500px;
+}
+#titulo-nav{
+    color: aliceblue;
+}
+#itens-nav {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+.nav-item a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.nav-item :hover{
+    color: rgb(16, 44, 93);
+}
