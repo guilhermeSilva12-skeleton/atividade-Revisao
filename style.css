@@ -27,7 +27,6 @@
     text-decoration: none;
     color: aliceblue;
 }
-
 .nav-item :hover{
     color: rgb(16, 44, 93);
 }
