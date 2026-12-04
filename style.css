@@ -30,3 +30,31 @@
 .nav-item :hover{
     color: rgb(16, 44, 93);
 }
+#corpo{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 0px 25px;
+}
+#programacao {
+    display: flex;
+    margin: 0px 25px;
+}
+#titulo-section1 {
+    color: blue;
+    font-size: 24px;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 300px;
+    background-color: blueviolet;
+    border: 1px solid black;
+    border-radius: 25px;
+}
+.texto1 {
+    padding: 15px;
+    color: aqua;
+
+}
